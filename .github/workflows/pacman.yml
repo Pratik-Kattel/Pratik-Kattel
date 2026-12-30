@@ -1,18 +1,15 @@
 name: pacman contribution graph
-
 on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
   push:
     branches: [main]
-
 jobs:
   generate:
     permissions:
       contents: write
     runs-on: ubuntu-latest
-    timeout-minutes: 20
     steps:
       - uses: abozanona/pacman-contribution-graph@main
         with:
