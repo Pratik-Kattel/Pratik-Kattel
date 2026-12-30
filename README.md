@@ -12,7 +12,7 @@
 
 # 🤔 About me
 
-<img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Coding" width="330" />
+<img align="right" src="https://github.com/user-attachments/assets/2dbd5df2-1b1a-48c2-a2f8-eee338646c8c" alt="Coding" width="330" />
 
 - 🚀 Currently working at **Tech Trendo Multipurpose Company**
 - 🎓 Student passionate about building real-world applications
